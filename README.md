@@ -147,3 +147,7 @@ Verify deployment version:
 ```bash
 curl https://yourdomain.com/version.json
 ```
+
+## License
+
+Original code and other original material owned by Eric Song in this repository are licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`). This license does not alter the licenses or other rights of third-party dependencies, assets, trademarks, or other third-party material. Previously released versions remain subject to the licenses under which they were distributed.
